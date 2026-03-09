@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TSAR 0.1 - Présentation</title>
+    <style>
+        /* --- RESET & BASE --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+        body { background-color: #0b0b0b; color: #f0f0f0; line-height: 1.6; }
+        a { color: #5aff5a; text-decoration: none; transition: 0.3s; }
+        a:hover { color: #00ff00; }
+
+        /* --- HEADER --- */
+        header { background-color: #121212; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #5aff5a; position: sticky; top: 0; z-index: 1000; }
+        header h1 { font-size: 1.8rem; color: #5aff5a; }
+        nav ul { display: flex; list-style: none; gap: 20px; }
+        nav li { font-weight: bold; }
+
+        /* --- HERO SECTION --- */
+        .hero { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 90vh; text-align: center; background: url no-repeat center/cover; }
+        .hero h2 { font-size: 3rem; margin-bottom: 20px; text-shadow: 2px 2px 5px black; }
+        .hero p { font-size: 1.2rem; max-width: 600px; text-shadow: 1px 1px 3px black; }
+        .hero a { margin-top: 20px; padding: 10px 20px; border: 2px solid #5aff5a; border-radius: 5px; font-weight: bold; }
+
+        /* --- SECTIONS --- */
+        section { padding: 60px 20px; max-width: 1200px; margin: auto; }
+        section h2 { color: #5aff5a; font-size: 2rem; margin-bottom: 20px; border-bottom: 2px solid #5aff5a; display: inline-block; padding-bottom: 5px; }
+        section p { margin-bottom: 20px; }
+
+        /* --- ABOUT --- */
+        .about { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+        .about img { max-width: 300px; border: 2px solid #5aff5a; border-radius: 10px; }
+        .about .text { flex: 1; }
+
+        /* --- PROJECTS --- */
+        .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .project-card { background-color: #1a1a1a; padding: 20px; border: 2px solid #5aff5a; border-radius: 10px; transition: transform 0.3s; }
+        .project-card:hover { transform: scale(1.05); }
+        .project-card h3 { margin-bottom: 10px; color: #5aff5a; }
+        .project-card p { font-size: 0.95rem; }
+
+        /* --- CONTACT --- */
+        .contact form { display: flex; flex-direction: column; gap: 15px; max-width: 500px; }
+        .contact input, .contact textarea { padding: 10px; border-radius: 5px; border: 1px solid #5aff5a; background-color: #121212; color: #f0f0f0; }
+        .contact button { padding: 10px; border: 2px solid #5aff5a; border-radius: 5px; background-color: transparent; color: #5aff5a; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        .contact button:hover { background-color: #5aff5a; color: #0b0b0b; }
+
+        /* --- FOOTER --- */
+        footer { text-align: center; padding: 20px; background-color: #121212; border-top: 2px solid #5aff5a; }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            header { flex-direction: column; gap: 10px; }
+            .about { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <h1>TSAR 0.1</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <h2>Bienvenue sur mon site</h2>
+        <p>Je suis TSAR 0.1, créateur de contenu gaming (GTA, COD) et passionné de style militaire/tactique. Explore mes projets et mes vidéos !</p>
+        <a href="#projects">Voir mes projets</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      
+        <div class="text">
+            <h2>À propos de moi</h2>
+            <p>Salut, je suis TSAR 0.1, créateur de contenu tactique et gaming. Je réalise des vidéos sur GTA 5, Call of Duty, et je développe également mes compétences en informatique pour devenir un pro du domaine. Mon style est militaire, futuriste et immersif.</p>
+            <p>Suivez-moi sur YouTube : <a href="https://www.youtube.com/@Anonime80115" target="_blank">Anonime80115</a></p>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+        <h2>Mes projets</h2>
+        <div class="project-card">
+            <h3>Chaine Twitch</h3>
+            <p>Entretien et live en fin de semaine</p>
+        </div>
+        <div class="project-card">
+            <h3>Evolution</h3>
+            <p>Devenir meilleur</p>
+        </div>
+        <div class="project-card">
+            <h3>GTA Crew</h3>
+            <p>Creation de mon propre crew sur GTA5</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2>Contact</h2>
+        <form>
+            <input type="text" placeholder="Nom" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Message" rows="5" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2026 TSAR 0.1 | Tous droits réservés
+    </footer>
+</body>
+</html>
